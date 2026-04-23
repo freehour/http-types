@@ -1,0 +1,35 @@
+{
+    "name": "@freehour/http-types",
+    "private": false,
+    "displayName": "http-types",
+    "description": "HTTP types, methods, and status codes for TypeScript.",
+    "version": "1.0.0",
+    "type": "module",
+    "repository": {
+        "type": "git",
+        "url": "git+https://github.com/freehour/http-types.git"
+    },
+    "scripts": {
+        "lint": "eslint ./lib --ext ts",
+        "build": "bun run lint && tsc && vite build"
+    },
+    "files": [
+        "dist"
+    ],
+    "exports": {
+        ".": {
+            "types": "./dist/index.d.ts",
+            "import": "./dist/index.js"
+        }
+    },
+    "dependencies": {},
+    "devDependencies": {
+        "@freehour/eslint-rules": "^1.0.19",
+        "ajv": "^8.18.0",
+        "bun-types": "^1.3.13",
+        "eslint": "9.39.4",
+        "typescript": "^6.0.3",
+        "vite": "^8.0.10",
+        "vite-plugin-dts": "^4.5.4"
+    }
+}
